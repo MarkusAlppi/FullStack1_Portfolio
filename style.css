@@ -1,0 +1,25 @@
+
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #666465;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+ul, table, a, img, iframe {
+    display: table;
+    text-align: left;
+    margin: 0 auto;
+}
+
+.boxes {
+    max-width: 60%;
+    margin: 0 auto;
+    background: rgb(240, 248, 245);
+    padding: 2rem;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
